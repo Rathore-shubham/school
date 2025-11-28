@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Soft cream background */
+    --background: 45 30% 97%;
+    --foreground: 220 15% 25%;
+
+    /* Card surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 25%;
+
+    /* Soft mint green - primary brand color (growth, nature) */
+    --primary: 160 45% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Warm peach - secondary color (warmth, care) */
+    --secondary: 25 75% 75%;
+    --secondary-foreground: 220 15% 25%;
+
+    /* Soft lavender - muted/accent (creativity, calm) */
+    --muted: 250 40% 92%;
+    --muted-foreground: 220 15% 45%;
+
+    /* Soft butter yellow - accent (joy, energy) */
+    --accent: 45 90% 75%;
+    --accent-foreground: 220 15% 25%;
+
+    --destructive: 0 72% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 160 45% 65%;
+
+    /* Rounded, friendly design */
+    --radius: 1rem;
+
+    /* Custom gradient backgrounds */
+    --gradient-mint: linear-gradient(135deg, hsl(160 45% 75%) 0%, hsl(160 45% 65%) 100%);
+    --gradient-peach: linear-gradient(135deg, hsl(25 85% 82%) 0%, hsl(25 75% 75%) 100%);
+    --gradient-lavender: linear-gradient(135deg, hsl(250 50% 92%) 0%, hsl(250 40% 88%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(160 45% 75%) 0%, hsl(250 40% 88%) 100%);
+
+    /* Smooth transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Soft shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(220 15% 25% / 0.08);
+    --shadow-card: 0 8px 30px -8px hsl(220 15% 25% / 0.12);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
